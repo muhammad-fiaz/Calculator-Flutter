@@ -44,3 +44,5 @@ app.*.map.json
 /android/app/google-services.json
 /android/app/keystore.jks
 /android/keystore.properties
+config.bat
+node_modules

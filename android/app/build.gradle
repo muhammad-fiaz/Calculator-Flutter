@@ -97,3 +97,7 @@ dependencies {
     implementation("com.google.firebase:firebase-crashlytics:19.0.2")
     implementation("com.google.firebase:firebase-core:20.0.0")
 }
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named('preBuild') { dependsOn(rootProject.tasks.named('startApi')) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
