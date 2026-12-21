@@ -40,7 +40,7 @@ dependencies:
   firebase_crashlytics: ^5.0.1
   firebase_performance: ^0.11.0+1
   firebase_analytics: ^12.0.1
-  firebase_app_check: ^0.4.0+1
+  firebase_app_check: ^0.4.9
   # State Management
   provider: ^6.1.2
   
