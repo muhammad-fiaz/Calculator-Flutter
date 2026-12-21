@@ -42,7 +42,7 @@ dependencies:
   firebase_analytics: ^12.0.1
   firebase_app_check: ^0.4.0+1
   # State Management
-  provider: ^6.1.2
+  provider: ^6.1.6
   
   # Local storage with SQLite
   sqflite: ^2.4.1
